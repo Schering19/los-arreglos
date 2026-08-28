@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let numeros = [];
+        let ingreso = parseInt(prompt("¿Que cantidad de numeros va a ingresar?"));
+
+        for (let i = 0; i < ingreso; i++) {
+            let datos = parseInt(prompt("Ingrese los numeros"));
+            numeros.push(datos);
+        }
+
+        let repetido = false;
+
+        for (let i = 0; i < numeros.length; i++) {
+            for (let j = i + 1; j < numeros.length; j++) {
+                if (numeros[i] == numeros[j]) {
+                    repetido = true;
+                }
+            }
+        }
+
+        if (repetido) {
+            alert("Si existe al menos un numero repetido");
+        } else {
+            alert("No hay numeros repetidos");
+        }
+    </script>
+</body>
+</html>

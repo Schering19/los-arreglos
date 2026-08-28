@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let numeros = [];
+        let ingreso = parseInt(prompt("¿Que cantidad de numeros va a ingresar?"));
+
+        for (let i = 0; i < ingreso; i++) {
+            let datos = parseInt(prompt("Ingrese los numeros"));
+            numeros.push(datos);
+        }
+
+        let valor = parseInt(prompt("Ingrese el entero a buscar"));
+        let encontrado = false;
+
+        for (let i = 0; i < numeros.length; i++) {
+            if (numeros[i] == valor) {
+                encontrado = true;
+            }
+        }
+
+        if (encontrado) {
+            alert("El valor " + valor + " si esta en el vector");
+        } else {
+            alert("El valor " + valor + " no esta en el vector");
+        }
+    </script>
+</body>
+</html>

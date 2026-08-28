@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let numeros = [];
+        let ingreso = parseInt(prompt("¿Que cantidad de numeros va a ingresar?"));
+        let suma = 0;
+
+        for (let i = 0; i < ingreso; i++) {
+            let datos = parseInt(prompt("Ingrese los numeros"));
+            numeros.push(datos);
+            suma = suma + datos;
+        }
+
+        let promedio = suma / numeros.length;
+
+        alert("El promedio entero es: " + promedio);
+    </script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // Leer 5 enteros, almacenarlos en un vector y determinar en qué posición
+        // del vector está el mayor número leído. 
+
+        let numeros = [];
+
+        let ingreso = parseInt(prompt("¿Que cantidad de numeros va a ingresar?"));
+
+        for (let i = 0; i < ingreso; i++) {
+            let datos = parseInt(prompt("Ingrese los numeros"));
+            numeros.push(datos);
+        }
+
+        let mayor = numeros[0];
+        let posicion = 0;
+
+        for (let i = 1; i < numeros.length; i++) {
+            if (numeros[i] > mayor) {
+                mayor = numeros[i];
+                posicion = i;
+            }
+        }
+
+        alert("El numero mayor es: " + mayor );
+    </script>
+</body>
+
+</html>

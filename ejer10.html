@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let numeros = [];
+        let ingreso = parseInt(prompt("¿Que cantidad de numeros va a ingresar?"));
+
+        for (let i = 0; i < ingreso; i++) {
+            let datos = parseInt(prompt("Ingrese los numeros"));
+            numeros.push(datos);
+        }
+
+        let valor = parseInt(prompt("Ingrese el entero a comparar"));
+        let ultimo_val = Math.abs(valor) % 10;
+        let contador = 0;
+
+        for (let i = 0; i < numeros.length; i++) {
+            let ultimo_di = Math.abs(numeros[i]) % 10;
+            if (ultimo_di === ultimo_val) {
+                contador++;
+            }
+        }
+
+        alert("Cantidad de numeros que terminan en el mismo digito: " + contador);
+    </script>
+</body>
+</html>

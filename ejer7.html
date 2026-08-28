@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let numeros = [];
+        let ingreso = parseInt(prompt("¿Que cantidad de numeros va a ingresar?"));
+
+        for (let i = 0; i < ingreso; i++) {
+            let datos = parseInt(prompt("Ingrese los numeros"));
+            numeros.push(datos);
+        }
+
+        let contador = 0;
+        let posiciones = [];
+
+        for (let i = 0; i < numeros.length; i++) {
+            if (numeros[i] < 0) {
+                contador++;
+                posiciones.push(i);
+            }
+        }
+
+        alert("Cantidad de negativos: " + contador + "\nPosiciones: " + posiciones);
+    </script>
+</body>
+</html>

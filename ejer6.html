@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let numeros = [];
+        let ingreso = parseInt(prompt("¿Que cantidad de numeros va a ingresar?"));
+
+        for (let i = 0; i < ingreso; i++) {
+            let datos = parseInt(prompt("Ingrese los numeros"));
+            if (datos % 3 == 0) {
+                numeros.push(datos);
+            }
+        }
+
+        alert("Numeros multiplos de 3 almacenados: " + numeros);
+    </script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let numeros = [];
+        let ingreso = parseInt(prompt("¿Que cantidad de numeros va a ingresar?"));
+        let suma = 0;
+
+        for (let i = 0; i < ingreso; i++) {
+            let datos = parseInt(prompt("Ingrese los numeros"));
+            numeros.push(datos);
+            suma += datos;
+        }
+
+        let promedio = suma / numeros.length;
+        let encontrado = false;
+
+        for (let i = 0; i < numeros.length; i++) {
+            if (numeros[i] == promedio) {
+                encontrado = true;
+            }
+        }
+
+        if (encontrado) {
+            alert("El promedio (" + promedio + ") si esta almacenado en el vector");
+        } else {
+            alert("El promedio (" + promedio + ") no esta almacenado en el vector");
+        }
+    </script>
+</body>
+</html>

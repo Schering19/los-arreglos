@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let numeros = [];
+        let ingreso = parseInt(prompt("¿Que cantidad de numeros va a ingresar?"));
+
+        for (let i = 0; i < ingreso; i++) {
+            let datos = parseInt(prompt("Ingrese los numeros"));
+            numeros.push(datos);
+        }
+
+        let contador = 0;
+
+        for (let i = 0; i < numeros.length; i++) {
+            if (numeros[i] < 100) {
+                contador++;
+            }
+        }
+
+        alert("Cantidad de numeros con menos de 3 digitos: " + contador);
+    </script>
+</body>
+</html>

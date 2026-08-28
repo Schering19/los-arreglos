@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let cont = [];
+        let num = parseInt(prompt("¿Que cantidad de numeros va a ingresar?"));
+
+        for (let i = 0; i < num; i++) {
+            let num1 = prompt("Ingrese los numeros");
+            cont.push(num1);
+        }
+
+        for (let i = 0; i < num; i++) {
+            if(cont[i] %2 ==0){
+            alert(cont[i]);  
+            }
+        }
+    </script>
+</body>
+</html>
